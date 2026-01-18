@@ -1,0 +1,23 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "696d0bcfe1e4c42b224afab0",
+  "test_message": "What are the key findings in the uploaded research documents?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-18T16:36:27.727751",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "I couldn't find relevant information in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "error_reason": "No relevant documents found"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-08T08:56:42Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"I couldn't find relevant information in the uploaded documents.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"error_reason\": \"No relevant documents found\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-08T08:56:42Z\"\n  }\n}"
+}

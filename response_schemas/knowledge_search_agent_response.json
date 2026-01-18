@@ -1,0 +1,51 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "696d0bcfe1e4c42b224afab0",
+  "agent_purpose": "research",
+  "description": "Returns comprehensive answers from PDF documents with source citations including document names, page numbers, excerpts, and relevance scores. Maintains conversation context for follow-up questions.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "error_reason": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I couldn't find relevant information in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "error_reason": "No relevant documents found"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-08T08:56:42Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-18T16:36:27.728478",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I couldn't find relevant information in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "error_reason": "No relevant documents found"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-08T08:56:42Z"
+    }
+  },
+  "test_passed": true
+}

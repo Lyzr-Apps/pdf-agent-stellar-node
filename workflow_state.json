@@ -1,0 +1,26 @@
+{
+  "workflow_name": "Knowledge Search Agent",
+  "workflow_type": "single_agent",
+  "status": "completed",
+  "agents_created": [
+    {
+      "agent_id": "696d0bcfe1e4c42b224afab0",
+      "name": "Knowledge Search Agent",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "696d0bbb3243aa6a02055873",
+      "response_schema_saved": true,
+      "tested": true
+    }
+  ],
+  "knowledge_bases_created": [
+    {
+      "rag_id": "696d0bbb3243aa6a02055873",
+      "rag_name": "knowledgesearchpdfrepositoryru1x",
+      "name": "Knowledge Search PDF Repository"
+    }
+  ],
+  "total_agents": 1,
+  "completed_agents": 1,
+  "last_updated": "2026-01-18T00:00:00Z"
+}
